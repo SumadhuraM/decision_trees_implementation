@@ -127,7 +127,7 @@ Training Time: 106.67 ms
 ## Project Structure
 
 ```
-decision-trees-iris/
+decision-trees-implementation/
 │
 ├── README.md                         # Documentation
 └── decision_trees.ipynb         # Main notebook
